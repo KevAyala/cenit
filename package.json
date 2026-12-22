@@ -1,0 +1,36 @@
+{
+  "name": "cenit",
+  "version": "1.0.0",
+  "description": "Sistema de diseño editorial: un disco, una línea y seis combinaciones de color.",
+  "license": "MIT",
+  "author": "Kev Ayala",
+  "repository": "github:KevAyala/cenit",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./js/cenit.d.ts",
+      "import": "./js/cenit.mjs"
+    },
+    "./cenit.css": "./css/cenit.css",
+    "./tokens": "./tokens/cenit.tokens.json"
+  },
+  "files": [
+    "css",
+    "js",
+    "fonts",
+    "tokens",
+    "motivos",
+    "iconos",
+    "DESIGN.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "react",
+    "agent-skills",
+    "design.md"
+  ]
+}

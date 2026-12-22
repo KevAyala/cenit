@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es" data-theme="papel">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1240">
+<title>Carteles · Cenit</title>
+<link rel="stylesheet" href="../css/cenit.css">
+<script src="lib/react.production.min.js"></script>
+<script src="lib/react-dom.production.min.js"></script>
+<script src="../js/cenit.js"></script>
+<script src="fotos.js"></script>
+</head>
+<body style="margin:0">
+<style>body{margin:0}#r{width:1240px;min-height:660px}
+#r{padding:40px;display:block}.c .big{margin-top:-130px}.c .cenit-escena-a{transform:translateY(118px)}.c[data-combo=selva] .cenit-nota{color:#16181b!important}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.c{height:580px;position:relative;overflow:hidden}.c h2{font:300 78px/.86 var(--font-sans);letter-spacing:-.06em;color:var(--tinta)}.c h2 b{font-weight:700}.pd{padding:28px;height:100%;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.big{position:absolute;width:640px;left:-60px;top:-120px}
+</style>
+<div id="r" class="cenit-hoja"></div>
+<script>
+var h=React.createElement,I=window.Cenit;
+ReactDOM.createRoot(document.getElementById('r')).render(h('div',{className:'g'},
+h('div',{className:'c','data-combo':'medusa'},h(I.Fondo,{color:'frio',alto:'100%'},h('div',{className:'big'},h(I.Motivo,{forma:'eclipse',invertir:true})),h('div',{className:'pd'},h('span',{className:'cenit-nota'},''),h('div',null,h('h2',null,'Noche ',h('b',null,'de jazz')),h('p',{className:'cenit-nota',style:{marginTop:16}},'22:30 · Terraza Luz'))))),
+h('div',{className:'c','data-combo':'cobalto'},h(I.Mosaico,{cols:3,celda:145,celdas:[{figura:'cuarto',fondo:'calido',color:'frio'},{figura:'circulo',fondo:'frio',color:'medio',radio:36},{figura:'cuarto',fondo:'medio',color:'hondo',giro:1},{contenido:h('h2',{style:{fontSize:104}},'Arte ',h('b',null,'en la calle')),fondo:'calido',ancho:3,alto:2},{figura:'arco',fondo:'medio',color:'frio'},{contenido:[h('span',{className:'cenit-nota',key:1},'Domingo'),h('span',{className:'n',key:2},'10')],fondo:'frio'},{figura:'cuarto',fondo:'hondo',color:'calido',giro:2}]})),
+h('div',{className:'c','data-combo':'selva'},h(I.Escena,{forma:'ondas',fondo:'calido',alto:580},h('div',{className:'pd'},h('h2',null,'Picnic ',h('b',null,'y sol')),h('p',{className:'cenit-nota',style:{color:'#f4f4f3'}},'Domingo 12:00 · Parque Sur'))))));
+</script>
+</body>
+</html>

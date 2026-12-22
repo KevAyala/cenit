@@ -1,0 +1,455 @@
+{
+  "color": {
+    "$type": "color",
+    "papel": {
+      "papel": {
+        "$value": "#f4f4f3",
+        "$description": "Fondo de todo. En Papel lleva grano encima; en Noche va liso."
+      },
+      "papel-2": {
+        "$value": "#eaeae7",
+        "$description": "Superficie secundaria: celdas vacías, zonas inactivas."
+      },
+      "tarjeta": {
+        "$value": "#fbfbf9",
+        "$description": "Relleno de etiquetas, cajas y campos sobre papel."
+      },
+      "tinta": {
+        "$value": "#16181b",
+        "$description": "Texto principal, línea fuerte sobre títulos y bordes de controles."
+      },
+      "tinta-2": {
+        "$value": "#3c4047",
+        "$description": "Párrafos y descripciones sobre papel o tarjeta."
+      },
+      "tenue": {
+        "$value": "#5d6168",
+        "$description": "Notas, unidades, pies de página."
+      },
+      "linea": {
+        "$value": "#b9bdc3",
+        "$description": "Línea fina entre bloques. Solo separa; nunca es el borde de un control."
+      },
+      "azul": {
+        "$value": "#0d4a86",
+        "$description": "Color principal de interfaz: enlaces, foco y kicker. Las combinaciones lo cambian por su frio."
+      },
+      "azul-medio": {
+        "$value": "#5b8fc4",
+        "$description": "Segundo paso del azul en gráficas. No para texto en Papel."
+      },
+      "azul-lavado": {
+        "$value": "#e3ebf4",
+        "$description": "Fondo de cajas relacionadas con datos o almacenamiento."
+      },
+      "naranja": {
+        "$value": "#f06a2a",
+        "$description": "Primer aviso y anillos interiores. Solo relleno, nunca texto en Papel."
+      },
+      "naranja-lavado": {
+        "$value": "#fde4d6",
+        "$description": "Fondo de la caja que está activa o en uso."
+      },
+      "rojo": {
+        "$value": "#e2401a",
+        "$description": "Estado: atender. No cambia con la combinación."
+      },
+      "rojo-texto": {
+        "$value": "#be2d0f",
+        "$description": "El mismo rojo para texto chico y mensajes de error (4.7:1 sobre papel con grano)."
+      },
+      "rojo-hondo": {
+        "$value": "#8f1f08",
+        "$description": "Extremo alto de la escala. Relleno."
+      },
+      "nucleo": {
+        "$value": "#3d0a02",
+        "$description": "Centro de los anillos. No se usa en nada más."
+      },
+      "gris": {
+        "$value": "#a9b1ba",
+        "$description": "Comparación o estado anterior en gráficas. Solo relleno."
+      },
+      "gris-oscuro": {
+        "$value": "#6b7280",
+        "$description": "Sin color asignado: el sistema duda y pasa a una persona."
+      },
+      "verde": {
+        "$value": "#12945f",
+        "$description": "Punto de estado: en orden. Siempre con texto."
+      },
+      "ambar": {
+        "$value": "#c97d05",
+        "$description": "Punto de estado: revisar. Siempre con texto."
+      },
+      "kicker": {
+        "$value": "#0d4a86",
+        "$description": "Línea corta arriba del título. Azul en Papel, durazno en Noche."
+      },
+      "anillo-base": {
+        "$value": "#f4f4f3",
+        "$description": "Disco claro bajo los anillos cálidos. Igual en los dos temas."
+      },
+      "sobre-color": {
+        "$value": "#fbfbf9",
+        "$description": "Texto sobre tinta, azul o rojo."
+      },
+      "frio": {
+        "$value": "{color.papel.azul}",
+        "$description": "Papel gráfico. Color principal: texto, series y botón de color. Cambia con data-combo."
+      },
+      "medio": {
+        "$value": "{color.papel.azul-medio}",
+        "$description": "Papel gráfico. Relleno de apoyo. Cambia con data-combo."
+      },
+      "calido": {
+        "$value": "{color.papel.naranja}",
+        "$description": "Papel gráfico. Relleno claro de contraste. Cambia con data-combo."
+      },
+      "intenso": {
+        "$value": "{color.papel.rojo}",
+        "$description": "Papel gráfico. Acento. Cifras de 24px o más y rellenos. Cambia con data-combo."
+      },
+      "hondo": {
+        "$value": "{color.papel.rojo-hondo}",
+        "$description": "Papel gráfico. Extremo oscuro del acento. Cambia con data-combo."
+      }
+    },
+    "noche": {
+      "papel": {
+        "$value": "#0b1a2c",
+        "$description": "Fondo de todo. En Papel lleva grano encima; en Noche va liso."
+      },
+      "papel-2": {
+        "$value": "#13263c",
+        "$description": "Superficie secundaria: celdas vacías, zonas inactivas."
+      },
+      "tarjeta": {
+        "$value": "#13263c",
+        "$description": "Relleno de etiquetas, cajas y campos sobre papel."
+      },
+      "tinta": {
+        "$value": "#eef1f4",
+        "$description": "Texto principal, línea fuerte sobre títulos y bordes de controles."
+      },
+      "tinta-2": {
+        "$value": "#c5cfda",
+        "$description": "Párrafos y descripciones sobre papel o tarjeta."
+      },
+      "tenue": {
+        "$value": "#9fb0c2",
+        "$description": "Notas, unidades, pies de página."
+      },
+      "linea": {
+        "$value": "#3a4a5e",
+        "$description": "Línea fina entre bloques. Solo separa; nunca es el borde de un control."
+      },
+      "azul": {
+        "$value": "#8fb8e0",
+        "$description": "Color principal de interfaz: enlaces, foco y kicker. Las combinaciones lo cambian por su frio."
+      },
+      "azul-medio": {
+        "$value": "#5b8fc4",
+        "$description": "Segundo paso del azul en gráficas. No para texto en Papel."
+      },
+      "azul-lavado": {
+        "$value": "#1b3654",
+        "$description": "Fondo de cajas relacionadas con datos o almacenamiento."
+      },
+      "naranja": {
+        "$value": "#f06a2a",
+        "$description": "Primer aviso y anillos interiores. Solo relleno, nunca texto en Papel."
+      },
+      "naranja-lavado": {
+        "$value": "#4a2a1c",
+        "$description": "Fondo de la caja que está activa o en uso."
+      },
+      "rojo": {
+        "$value": "#ff7a55",
+        "$description": "Estado: atender. No cambia con la combinación."
+      },
+      "rojo-texto": {
+        "$value": "#ff7a55",
+        "$description": "El mismo rojo para texto chico y mensajes de error (4.7:1 sobre papel con grano)."
+      },
+      "rojo-hondo": {
+        "$value": "#dd5430",
+        "$description": "Extremo alto de la escala. Relleno."
+      },
+      "nucleo": {
+        "$value": "#3d0a02",
+        "$description": "Centro de los anillos. No se usa en nada más."
+      },
+      "gris": {
+        "$value": "#6b7f96",
+        "$description": "Comparación o estado anterior en gráficas. Solo relleno."
+      },
+      "gris-oscuro": {
+        "$value": "#9fb0c2",
+        "$description": "Sin color asignado: el sistema duda y pasa a una persona."
+      },
+      "verde": {
+        "$value": "#4cc38a",
+        "$description": "Punto de estado: en orden. Siempre con texto."
+      },
+      "ambar": {
+        "$value": "#e5a13a",
+        "$description": "Punto de estado: revisar. Siempre con texto."
+      },
+      "kicker": {
+        "$value": "#f6a374",
+        "$description": "Línea corta arriba del título. Azul en Papel, durazno en Noche."
+      },
+      "anillo-base": {
+        "$value": "#f4f4f3",
+        "$description": "Disco claro bajo los anillos cálidos. Igual en los dos temas."
+      },
+      "sobre-color": {
+        "$value": "#0b1a2c",
+        "$description": "Texto sobre tinta, azul o rojo."
+      },
+      "frio": {
+        "$value": "{color.noche.azul}",
+        "$description": "Papel gráfico. Color principal: texto, series y botón de color. Cambia con data-combo."
+      },
+      "medio": {
+        "$value": "{color.noche.azul-medio}",
+        "$description": "Papel gráfico. Relleno de apoyo. Cambia con data-combo."
+      },
+      "calido": {
+        "$value": "{color.noche.naranja}",
+        "$description": "Papel gráfico. Relleno claro de contraste. Cambia con data-combo."
+      },
+      "intenso": {
+        "$value": "{color.noche.rojo}",
+        "$description": "Papel gráfico. Acento. Cifras de 24px o más y rellenos. Cambia con data-combo."
+      },
+      "hondo": {
+        "$value": "{color.noche.rojo-hondo}",
+        "$description": "Papel gráfico. Extremo oscuro del acento. Cambia con data-combo."
+      }
+    },
+    "combinacion": {
+      "iris": {
+        "frio": {
+          "$value": "#0d4a86"
+        },
+        "medio": {
+          "$value": "#5b8fc4"
+        },
+        "calido": {
+          "$value": "#f06a2a"
+        },
+        "intenso": {
+          "$value": "#e2401a"
+        },
+        "hondo": {
+          "$value": "#8f1f08"
+        },
+        "nucleo": {
+          "$value": "#3d0a02"
+        }
+      },
+      "medusa": {
+        "frio": {
+          "$value": "#4b2e83"
+        },
+        "medio": {
+          "$value": "#9a86cf"
+        },
+        "calido": {
+          "$value": "#f58bb5"
+        },
+        "intenso": {
+          "$value": "#d6336c"
+        },
+        "hondo": {
+          "$value": "#7d1240"
+        },
+        "nucleo": {
+          "$value": "#33061b"
+        }
+      },
+      "selva": {
+        "frio": {
+          "$value": "#0f5a4a"
+        },
+        "medio": {
+          "$value": "#5fa893"
+        },
+        "calido": {
+          "$value": "#f2b632"
+        },
+        "intenso": {
+          "$value": "#c9541a"
+        },
+        "hondo": {
+          "$value": "#7a3208"
+        },
+        "nucleo": {
+          "$value": "#331303"
+        }
+      },
+      "aqua": {
+        "frio": {
+          "$value": "#0b5563"
+        },
+        "medio": {
+          "$value": "#85ced1"
+        },
+        "calido": {
+          "$value": "#ffb199"
+        },
+        "intenso": {
+          "$value": "#d8483e"
+        },
+        "hondo": {
+          "$value": "#7c1c22"
+        },
+        "nucleo": {
+          "$value": "#33080c"
+        }
+      },
+      "cobalto": {
+        "frio": {
+          "$value": "#1f3fbf"
+        },
+        "medio": {
+          "$value": "#8aa2f0"
+        },
+        "calido": {
+          "$value": "#d8e04a"
+        },
+        "intenso": {
+          "$value": "#738000"
+        },
+        "hondo": {
+          "$value": "#3d4700"
+        },
+        "nucleo": {
+          "$value": "#1a1f00"
+        }
+      },
+      "grafito": {
+        "frio": {
+          "$value": "#3c4047"
+        },
+        "medio": {
+          "$value": "#a9b1ba"
+        },
+        "calido": {
+          "$value": "#c9cdd2"
+        },
+        "intenso": {
+          "$value": "#5d6168"
+        },
+        "hondo": {
+          "$value": "#2a2d32"
+        },
+        "nucleo": {
+          "$value": "#0c0d0f"
+        }
+      }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "esp-4": {
+      "$value": {
+        "value": 4.0,
+        "unit": "px"
+      },
+      "$description": "Entre un número y su unidad."
+    },
+    "esp-8": {
+      "$value": {
+        "value": 8.0,
+        "unit": "px"
+      },
+      "$description": "Entre punto y texto."
+    },
+    "esp-12": {
+      "$value": {
+        "value": 12.0,
+        "unit": "px"
+      },
+      "$description": "Entre barras de un mismo grupo."
+    },
+    "esp-16": {
+      "$value": {
+        "value": 16.0,
+        "unit": "px"
+      },
+      "$description": "De la línea fina al contenido."
+    },
+    "esp-24": {
+      "$value": {
+        "value": 24.0,
+        "unit": "px"
+      },
+      "$description": "Entre bloques de una columna."
+    },
+    "esp-32": {
+      "$value": {
+        "value": 32.0,
+        "unit": "px"
+      },
+      "$description": "Relleno de tarjeta grande."
+    },
+    "esp-48": {
+      "$value": {
+        "value": 48.0,
+        "unit": "px"
+      },
+      "$description": "Entre columnas."
+    },
+    "esp-64": {
+      "$value": {
+        "value": 64.0,
+        "unit": "px"
+      },
+      "$description": "Entre secciones, y margen de página en escritorio."
+    },
+    "esp-96": {
+      "$value": {
+        "value": 96.0,
+        "unit": "px"
+      },
+      "$description": "Aire alrededor de los anillos."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "radio-celda": {
+      "$value": {
+        "value": 4.0,
+        "unit": "px"
+      },
+      "$description": "Celdas de una matriz."
+    },
+    "radio-caja": {
+      "$value": {
+        "value": 10.0,
+        "unit": "px"
+      },
+      "$description": "Cajas y campos."
+    },
+    "radio-pildora": {
+      "$value": {
+        "value": 40.0,
+        "unit": "px"
+      },
+      "$description": "Botones y etiquetas."
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "sans": {
+      "$value": [
+        "Sora",
+        "Arial",
+        "sans-serif"
+      ]
+    }
+  }
+}
