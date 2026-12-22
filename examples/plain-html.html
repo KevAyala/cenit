@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<title>Cenit without JavaScript</title>
+<link rel="stylesheet" href="../css/cenit.css">
+</head>
+<body style="margin:0">
+<style>body{margin:0}#r{width:1200px;min-height:1632px}
+.cenit-navbar{padding:0 56px}
+.mg{padding:24px 56px 0}.cab{position:relative;height:380px;padding:0 56px;display:flex;align-items:flex-end}.cab .cenit-xl{font-size:132px;padding-bottom:40px;position:relative}.cab i{position:absolute;right:56px;bottom:-80px;width:580px;height:290px;border-radius:290px 290px 0 0;background:var(--cool)}.cab i+i{right:56px;width:290px;height:145px;border-radius:145px 145px 0 0;background:var(--warm)}
+.ls{display:grid;gap:0}.ls>div{display:grid;grid-template-columns:220px 1fr auto;align-items:center;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}.ls>div:last-child{border-color:var(--ink)}.ls strong{font:300 52px/1 var(--font-sans);letter-spacing:-.05em;color:var(--ink)}.ls h3{font:300 32px/1.05 var(--font-sans);letter-spacing:-.035em;color:var(--ink)}.ls h3 b{font-weight:600}
+.tb{padding:0 56px}.tb .cenit-tabs-p{padding-top:12px}.pg{padding:44px 56px 72px;display:flex;justify-content:space-between;align-items:center}
+</style>
+<div id="r" class="cenit-page">
+  <div>
+    <nav class="cenit-navbar" aria-label="Main"><strong>Ronda</strong><a class="cenit-h" href="#"><span data-t="Events">Events</span></a><a class="cenit-h" href="#" aria-current="page"><span data-t="Venues">Venues</span></a><a class="cenit-h" href="#"><span data-t="Magazine">Magazine</span></a>
+    </nav>
+    <div class="mg">
+      <nav class="cenit-breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="#">Home</a>
+          </li>
+          <li><a href="#">Venues</a>
+          </li>
+          <li aria-current="page">Patio Norte</li>
+        </ol>
+      </nav>
+    </div>
+    <div class="cab"><h1 class="cenit-xl">Patio <br><b>Norte</b></h1><i aria-hidden="true"></i><i aria-hidden="true"></i>
+    </div>
+    <div class="tb">
+      <div>
+        <div class="cenit-tabs" role="tablist">
+          <button class="cenit-h" type="button" role="tab" aria-selected="true" tabindex="0"><span data-t="This week">This week</span></button>
+          <button class="cenit-h" type="button" role="tab" aria-selected="false" tabindex="-1"><span data-t="Regular">Regular</span></button>
+          <button class="cenit-h" type="button" role="tab" aria-selected="false" tabindex="-1"><span data-t="Getting there">Getting there</span></button>
+        </div>
+        <div role="tabpanel" class="cenit-tabs-p">
+          <div class="ls">
+            <div><strong>11:00</strong>
+              <div>
+                <h3>Coffee <b>workshop</b></h3><p class="cenit-note" style="margin-top: 6px;">Saturday 9, 12 seats</p>
+              </div>
+              <button type="button" class="cenit-icon-button" aria-label="View Coffee workshop" title="View Coffee workshop"><svg class="cenit-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+            </div>
+            <div><strong>20:00</strong>
+              <div>
+                <h3>Cinema <b>on the patio</b></h3><p class="cenit-note" style="margin-top: 6px;">Saturday 9, free entry</p>
+              </div>
+              <button type="button" class="cenit-icon-button" aria-label="View Cinema on the patio" title="View Cinema on the patio"><svg class="cenit-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+            </div>
+            <div><strong>10:00</strong>
+              <div>
+                <h3>Adopt <b>in the park</b></h3><p class="cenit-note" style="margin-top: 6px;">Sunday 10, free entry</p>
+              </div>
+              <button type="button" class="cenit-icon-button" aria-label="View Adopt in the park" title="View Adopt in the park"><svg class="cenit-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pg">
+      <nav class="cenit-pagination" aria-label="Pages">
+        <button type="button" class="side" aria-label="Previous"><svg class="cenit-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+        <button type="button" class="cenit-h" aria-label="Page 1"><span data-t="1">1</span></button>
+        <button type="button" class="cenit-h" aria-label="Page 2"><span data-t="2">2</span></button>
+        <button type="button" class="cenit-h" aria-label="Page 3" aria-current="page"><span data-t="3">3</span></button>
+        <button type="button" class="cenit-h" aria-label="Page 4"><span data-t="4">4</span></button><span aria-hidden="true">…</span>
+        <button type="button" class="cenit-h" aria-label="Page 12"><span data-t="12">12</span></button>
+        <button type="button" class="side" aria-label="Next"><svg class="cenit-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+      </nav><span class="cenit-note">34 events in total</span>
+    </div>
+    <footer>
+      <div class="cenit-fill " data-fill="cool">
+        <div class="cenit-fill-i">
+          <div class="cenit-footer">
+            <div class="cenit-footer-a">
+              <nav aria-label="Explore">
+                <h3>Explore</h3><a href="#">Events</a><a href="#">Venues</a><a href="#">Magazine</a>
+              </nav>
+              <nav aria-label="Help">
+                <h3>Help</h3><a href="#">Contact</a><a href="#">Privacy</a>
+              </nav><span class="cenit-note">Guadalajara, 2027</span>
+            </div>
+            <div class="cenit-footer-m" style="--l: 5;">Ronda</div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

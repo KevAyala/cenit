@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<title>Inner page · Cenit</title>
+<link rel="stylesheet" href="../css/cenit.css">
+<script src="lib/react.production.min.js"></script>
+<script src="lib/react-dom.production.min.js"></script>
+<script src="../js/cenit.js"></script>
+<script src="photos.js"></script>
+</head>
+<body style="margin:0">
+<style>body{margin:0}#r{width:1200px;min-height:1632px}
+.cenit-navbar{padding:0 56px}
+.mg{padding:24px 56px 0}.cab{position:relative;height:380px;padding:0 56px;display:flex;align-items:flex-end}.cab .cenit-xl{font-size:132px;padding-bottom:40px;position:relative}.cab i{position:absolute;right:56px;bottom:-80px;width:580px;height:290px;border-radius:290px 290px 0 0;background:var(--cool)}.cab i+i{right:56px;width:290px;height:145px;border-radius:145px 145px 0 0;background:var(--warm)}
+.ls{display:grid;gap:0}.ls>div{display:grid;grid-template-columns:220px 1fr auto;align-items:center;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}.ls>div:last-child{border-color:var(--ink)}.ls strong{font:300 52px/1 var(--font-sans);letter-spacing:-.05em;color:var(--ink)}.ls h3{font:300 32px/1.05 var(--font-sans);letter-spacing:-.035em;color:var(--ink)}.ls h3 b{font-weight:600}
+.tb{padding:0 56px}.tb .cenit-tabs-p{padding-top:12px}.pg{padding:44px 56px 72px;display:flex;justify-content:space-between;align-items:center}
+</style>
+<div id="r" class="cenit-page"></div>
+<script>
+var h=React.createElement,I=window.Cenit;
+function L(f){return h('div',{className:'ls'},f.map(function(e){return h('div',{key:e[0]},h('strong',null,e[0]),h('div',null,h('h3',null,e[1],' ',h('b',null,e[2])),h('p',{className:'cenit-note',style:{marginTop:6}},e[3])),h(I.IconButton,{icon:'arrow',text:'View '+e[1]+' '+e[2]}));}));}
+function S(){return h('div',null,h(I.Navbar,{brand:'Ronda',links:[{text:'Events'},{text:'Venues',current:true},{text:'Magazine'}]}),
+h('div',{className:'mg'},h(I.Breadcrumbs,{path:['Home','Venues','Patio Norte']})),
+h('div',{className:'cab'},h('h1',{className:'cenit-xl'},'Patio ',h('br'),h('b',null,'Norte')),h('i',{'aria-hidden':true}),h('i',{'aria-hidden':true})),
+h('div',{className:'tb'},h(I.Tabs,{tabs:[{title:'This week',content:L([['11:00','Coffee','workshop','Saturday 9, 12 seats'],['20:00','Cinema','on the patio','Saturday 9, free entry'],['10:00','Adopt','in the park','Sunday 10, free entry']])},{title:'Regular',content:L([['18:00','Book','club','Every Tuesday'],['19:30','Blindfold','chess','Every Thursday']])},{title:'Getting there',content:h('p',{className:'cenit-text',style:{fontSize:20}},'Enter through the parking lot. ',h('b',null,'There is room for bikes.'))}]})),
+h('div',{className:'pg'},h(I.Pagination,{total:12,page:3}),h('span',{className:'cenit-note'},'34 events in total')),
+h(I.Footer,{brand:'Ronda',note:'Guadalajara, 2027',groups:[{title:'Explore',links:['Events','Venues','Magazine']},{title:'Help',links:['Contact','Privacy']}]}));}
+
+ReactDOM.createRoot(document.getElementById('r')).render(h(S));
+</script>
+</body>
+</html>

@@ -1,352 +1,352 @@
 {
   "color": {
     "$type": "color",
-    "papel": {
-      "papel": {
+    "paper": {
+      "paper": {
         "$value": "#f4f4f3",
-        "$description": "The background of everything. Paper grain on top in Papel; flat in Noche."
+        "$description": "The background of everything. Paper grain on top in Paper; flat in Night."
       },
-      "papel-2": {
+      "paper-2": {
         "$value": "#eaeae7",
         "$description": "Secondary surface: empty cells, inactive areas."
       },
-      "tarjeta": {
+      "card": {
         "$value": "#fbfbf9",
         "$description": "Fill for labels, boxes and fields on paper."
       },
-      "tinta": {
+      "ink": {
         "$value": "#16181b",
         "$description": "Main text, the strong line above titles and control borders."
       },
-      "tinta-2": {
+      "ink-2": {
         "$value": "#3c4047",
         "$description": "Paragraphs and descriptions on paper or card."
       },
-      "tenue": {
+      "muted": {
         "$value": "#5d6168",
         "$description": "Notes, units, footers."
       },
-      "linea": {
+      "line": {
         "$value": "#b9bdc3",
         "$description": "Thin line between blocks. It only separates; never the border of a control."
       },
-      "azul": {
+      "blue": {
         "$value": "#0d4a86",
-        "$description": "Main interface color: links, focus and kicker. Combinations replace it with their frio."
+        "$description": "Main interface color: links, focus and kicker. Palettes replace it with their cool."
       },
-      "azul-medio": {
+      "blue-mid": {
         "$value": "#5b8fc4",
-        "$description": "Second step of blue in charts. Not for text in Papel."
+        "$description": "Second step of blue in charts. Not for text in Paper."
       },
-      "azul-lavado": {
+      "blue-wash": {
         "$value": "#e3ebf4",
         "$description": "Background for boxes about data or storage."
       },
-      "naranja": {
+      "orange": {
         "$value": "#f06a2a",
-        "$description": "First warning and inner rings. Fill only, never text in Papel."
+        "$description": "First warning and inner rings. Fill only, never text in Paper."
       },
-      "naranja-lavado": {
+      "orange-wash": {
         "$value": "#fde4d6",
         "$description": "Background of the box that is active or in use."
       },
-      "rojo": {
+      "red": {
         "$value": "#e2401a",
-        "$description": "Status: act now. Does not change with the combination."
+        "$description": "Status: act now. Does not change with the palette."
       },
-      "rojo-texto": {
+      "red-text": {
         "$value": "#be2d0f",
         "$description": "The same red for small text and error messages (4.7:1 on grained paper)."
       },
-      "rojo-hondo": {
+      "red-deep": {
         "$value": "#8f1f08",
         "$description": "High end of the scale. Fill."
       },
-      "nucleo": {
+      "core": {
         "$value": "#3d0a02",
         "$description": "Center of the rings. Not used anywhere else."
       },
-      "gris": {
+      "gray": {
         "$value": "#a9b1ba",
         "$description": "Comparison or previous state in charts. Fill only."
       },
-      "gris-oscuro": {
+      "gray-dark": {
         "$value": "#6b7280",
         "$description": "No color assigned: the system is unsure and hands over to a person."
       },
-      "verde": {
+      "green": {
         "$value": "#12945f",
         "$description": "Status dot: all good. Always with text."
       },
-      "ambar": {
+      "amber": {
         "$value": "#c97d05",
         "$description": "Status dot: review. Always with text."
       },
       "kicker": {
         "$value": "#0d4a86",
-        "$description": "Short line above the title. Blue in Papel, peach in Noche."
+        "$description": "Short line above the title. Blue in Paper, peach in Night."
       },
-      "anillo-base": {
+      "ring-base": {
         "$value": "#f4f4f3",
         "$description": "Light disc under the warm rings. Same in both themes."
       },
-      "sobre-color": {
+      "on-color": {
         "$value": "#fbfbf9",
         "$description": "Text on ink, blue or red."
       },
-      "frio": {
-        "$value": "{color.papel.azul}",
-        "$description": "Graphic paper. Main color: text, series and color button. Changes with data-combo."
+      "cool": {
+        "$value": "{color.paper.blue}",
+        "$description": "Graphic paper. Main color: text, series and color button. Changes with data-palette."
       },
-      "medio": {
-        "$value": "{color.papel.azul-medio}",
-        "$description": "Graphic paper. Supporting fill. Changes with data-combo."
+      "mid": {
+        "$value": "{color.paper.blue-mid}",
+        "$description": "Graphic paper. Supporting fill. Changes with data-palette."
       },
-      "calido": {
-        "$value": "{color.papel.naranja}",
-        "$description": "Graphic paper. Light contrast fill. Changes with data-combo."
+      "warm": {
+        "$value": "{color.paper.orange}",
+        "$description": "Graphic paper. Light contrast fill. Changes with data-palette."
       },
-      "intenso": {
-        "$value": "{color.papel.rojo}",
-        "$description": "Graphic paper. Accent. Figures of 24px or larger, and fills. Changes with data-combo."
+      "vivid": {
+        "$value": "{color.paper.red}",
+        "$description": "Graphic paper. Accent. Figures of 24px or larger, and fills. Changes with data-palette."
       },
-      "hondo": {
-        "$value": "{color.papel.rojo-hondo}",
-        "$description": "Graphic paper. Dark end of the accent. Changes with data-combo."
+      "deep": {
+        "$value": "{color.paper.red-deep}",
+        "$description": "Graphic paper. Dark end of the accent. Changes with data-palette."
       }
     },
-    "noche": {
-      "papel": {
+    "night": {
+      "paper": {
         "$value": "#0b1a2c",
-        "$description": "The background of everything. Paper grain on top in Papel; flat in Noche."
+        "$description": "The background of everything. Paper grain on top in Paper; flat in Night."
       },
-      "papel-2": {
+      "paper-2": {
         "$value": "#13263c",
         "$description": "Secondary surface: empty cells, inactive areas."
       },
-      "tarjeta": {
+      "card": {
         "$value": "#13263c",
         "$description": "Fill for labels, boxes and fields on paper."
       },
-      "tinta": {
+      "ink": {
         "$value": "#eef1f4",
         "$description": "Main text, the strong line above titles and control borders."
       },
-      "tinta-2": {
+      "ink-2": {
         "$value": "#c5cfda",
         "$description": "Paragraphs and descriptions on paper or card."
       },
-      "tenue": {
+      "muted": {
         "$value": "#9fb0c2",
         "$description": "Notes, units, footers."
       },
-      "linea": {
+      "line": {
         "$value": "#3a4a5e",
         "$description": "Thin line between blocks. It only separates; never the border of a control."
       },
-      "azul": {
+      "blue": {
         "$value": "#8fb8e0",
-        "$description": "Main interface color: links, focus and kicker. Combinations replace it with their frio."
+        "$description": "Main interface color: links, focus and kicker. Palettes replace it with their cool."
       },
-      "azul-medio": {
+      "blue-mid": {
         "$value": "#5b8fc4",
-        "$description": "Second step of blue in charts. Not for text in Papel."
+        "$description": "Second step of blue in charts. Not for text in Paper."
       },
-      "azul-lavado": {
+      "blue-wash": {
         "$value": "#1b3654",
         "$description": "Background for boxes about data or storage."
       },
-      "naranja": {
+      "orange": {
         "$value": "#f06a2a",
-        "$description": "First warning and inner rings. Fill only, never text in Papel."
+        "$description": "First warning and inner rings. Fill only, never text in Paper."
       },
-      "naranja-lavado": {
+      "orange-wash": {
         "$value": "#4a2a1c",
         "$description": "Background of the box that is active or in use."
       },
-      "rojo": {
+      "red": {
         "$value": "#ff7a55",
-        "$description": "Status: act now. Does not change with the combination."
+        "$description": "Status: act now. Does not change with the palette."
       },
-      "rojo-texto": {
+      "red-text": {
         "$value": "#ff7a55",
         "$description": "The same red for small text and error messages (4.7:1 on grained paper)."
       },
-      "rojo-hondo": {
+      "red-deep": {
         "$value": "#dd5430",
         "$description": "High end of the scale. Fill."
       },
-      "nucleo": {
+      "core": {
         "$value": "#3d0a02",
         "$description": "Center of the rings. Not used anywhere else."
       },
-      "gris": {
+      "gray": {
         "$value": "#6b7f96",
         "$description": "Comparison or previous state in charts. Fill only."
       },
-      "gris-oscuro": {
+      "gray-dark": {
         "$value": "#9fb0c2",
         "$description": "No color assigned: the system is unsure and hands over to a person."
       },
-      "verde": {
+      "green": {
         "$value": "#4cc38a",
         "$description": "Status dot: all good. Always with text."
       },
-      "ambar": {
+      "amber": {
         "$value": "#e5a13a",
         "$description": "Status dot: review. Always with text."
       },
       "kicker": {
         "$value": "#f6a374",
-        "$description": "Short line above the title. Blue in Papel, peach in Noche."
+        "$description": "Short line above the title. Blue in Paper, peach in Night."
       },
-      "anillo-base": {
+      "ring-base": {
         "$value": "#f4f4f3",
         "$description": "Light disc under the warm rings. Same in both themes."
       },
-      "sobre-color": {
+      "on-color": {
         "$value": "#0b1a2c",
         "$description": "Text on ink, blue or red."
       },
-      "frio": {
-        "$value": "{color.noche.azul}",
-        "$description": "Graphic paper. Main color: text, series and color button. Changes with data-combo."
+      "cool": {
+        "$value": "{color.night.blue}",
+        "$description": "Graphic paper. Main color: text, series and color button. Changes with data-palette."
       },
-      "medio": {
-        "$value": "{color.noche.azul-medio}",
-        "$description": "Graphic paper. Supporting fill. Changes with data-combo."
+      "mid": {
+        "$value": "{color.night.blue-mid}",
+        "$description": "Graphic paper. Supporting fill. Changes with data-palette."
       },
-      "calido": {
-        "$value": "{color.noche.naranja}",
-        "$description": "Graphic paper. Light contrast fill. Changes with data-combo."
+      "warm": {
+        "$value": "{color.night.orange}",
+        "$description": "Graphic paper. Light contrast fill. Changes with data-palette."
       },
-      "intenso": {
-        "$value": "{color.noche.rojo}",
-        "$description": "Graphic paper. Accent. Figures of 24px or larger, and fills. Changes with data-combo."
+      "vivid": {
+        "$value": "{color.night.red}",
+        "$description": "Graphic paper. Accent. Figures of 24px or larger, and fills. Changes with data-palette."
       },
-      "hondo": {
-        "$value": "{color.noche.rojo-hondo}",
-        "$description": "Graphic paper. Dark end of the accent. Changes with data-combo."
+      "deep": {
+        "$value": "{color.night.red-deep}",
+        "$description": "Graphic paper. Dark end of the accent. Changes with data-palette."
       }
     },
-    "combinacion": {
+    "palette": {
       "iris": {
-        "frio": {
+        "cool": {
           "$value": "#0d4a86"
         },
-        "medio": {
+        "mid": {
           "$value": "#5b8fc4"
         },
-        "calido": {
+        "warm": {
           "$value": "#f06a2a"
         },
-        "intenso": {
+        "vivid": {
           "$value": "#e2401a"
         },
-        "hondo": {
+        "deep": {
           "$value": "#8f1f08"
         },
-        "nucleo": {
+        "core": {
           "$value": "#3d0a02"
         }
       },
       "medusa": {
-        "frio": {
+        "cool": {
           "$value": "#4b2e83"
         },
-        "medio": {
+        "mid": {
           "$value": "#9a86cf"
         },
-        "calido": {
+        "warm": {
           "$value": "#f58bb5"
         },
-        "intenso": {
+        "vivid": {
           "$value": "#d6336c"
         },
-        "hondo": {
+        "deep": {
           "$value": "#7d1240"
         },
-        "nucleo": {
+        "core": {
           "$value": "#33061b"
         }
       },
       "selva": {
-        "frio": {
+        "cool": {
           "$value": "#0f5a4a"
         },
-        "medio": {
+        "mid": {
           "$value": "#5fa893"
         },
-        "calido": {
+        "warm": {
           "$value": "#f2b632"
         },
-        "intenso": {
+        "vivid": {
           "$value": "#c9541a"
         },
-        "hondo": {
+        "deep": {
           "$value": "#7a3208"
         },
-        "nucleo": {
+        "core": {
           "$value": "#331303"
         }
       },
       "aqua": {
-        "frio": {
+        "cool": {
           "$value": "#0b5563"
         },
-        "medio": {
+        "mid": {
           "$value": "#85ced1"
         },
-        "calido": {
+        "warm": {
           "$value": "#ffb199"
         },
-        "intenso": {
+        "vivid": {
           "$value": "#d8483e"
         },
-        "hondo": {
+        "deep": {
           "$value": "#7c1c22"
         },
-        "nucleo": {
+        "core": {
           "$value": "#33080c"
         }
       },
       "cobalto": {
-        "frio": {
+        "cool": {
           "$value": "#1f3fbf"
         },
-        "medio": {
+        "mid": {
           "$value": "#8aa2f0"
         },
-        "calido": {
+        "warm": {
           "$value": "#d8e04a"
         },
-        "intenso": {
+        "vivid": {
           "$value": "#738000"
         },
-        "hondo": {
+        "deep": {
           "$value": "#3d4700"
         },
-        "nucleo": {
+        "core": {
           "$value": "#1a1f00"
         }
       },
       "grafito": {
-        "frio": {
+        "cool": {
           "$value": "#3c4047"
         },
-        "medio": {
+        "mid": {
           "$value": "#a9b1ba"
         },
-        "calido": {
+        "warm": {
           "$value": "#c9cdd2"
         },
-        "intenso": {
+        "vivid": {
           "$value": "#5d6168"
         },
-        "hondo": {
+        "deep": {
           "$value": "#2a2d32"
         },
-        "nucleo": {
+        "core": {
           "$value": "#0c0d0f"
         }
       }
@@ -354,63 +354,63 @@
   },
   "spacing": {
     "$type": "dimension",
-    "esp-4": {
+    "space-4": {
       "$value": {
         "value": 4.0,
         "unit": "px"
       },
       "$description": "Between a number and its unit."
     },
-    "esp-8": {
+    "space-8": {
       "$value": {
         "value": 8.0,
         "unit": "px"
       },
       "$description": "Between a dot and its text."
     },
-    "esp-12": {
+    "space-12": {
       "$value": {
         "value": 12.0,
         "unit": "px"
       },
       "$description": "Between bars in the same group."
     },
-    "esp-16": {
+    "space-16": {
       "$value": {
         "value": 16.0,
         "unit": "px"
       },
       "$description": "From the thin line to the content."
     },
-    "esp-24": {
+    "space-24": {
       "$value": {
         "value": 24.0,
         "unit": "px"
       },
       "$description": "Between blocks in a column."
     },
-    "esp-32": {
+    "space-32": {
       "$value": {
         "value": 32.0,
         "unit": "px"
       },
       "$description": "Padding for large cards."
     },
-    "esp-48": {
+    "space-48": {
       "$value": {
         "value": 48.0,
         "unit": "px"
       },
       "$description": "Between columns."
     },
-    "esp-64": {
+    "space-64": {
       "$value": {
         "value": 64.0,
         "unit": "px"
       },
       "$description": "Between sections, and desktop page margin."
     },
-    "esp-96": {
+    "space-96": {
       "$value": {
         "value": 96.0,
         "unit": "px"
@@ -420,21 +420,21 @@
   },
   "radius": {
     "$type": "dimension",
-    "radio-celda": {
+    "radius-cell": {
       "$value": {
         "value": 4.0,
         "unit": "px"
       },
       "$description": "Cells in a matrix."
     },
-    "radio-caja": {
+    "radius-box": {
       "$value": {
         "value": 10.0,
         "unit": "px"
       },
       "$description": "Boxes and fields."
     },
-    "radio-pildora": {
+    "radius-pill": {
       "$value": {
         "value": 40.0,
         "unit": "px"

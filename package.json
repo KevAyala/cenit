@@ -1,7 +1,7 @@
 {
   "name": "cenit",
   "version": "1.0.0",
-  "description": "Editorial design system: a disc, a line and six color combinations.",
+  "description": "Editorial design system: a disc, a line and six palettes.",
   "license": "MIT",
   "author": "Kev Ayala",
   "repository": "github:KevAyala/cenit",
@@ -19,8 +19,8 @@
     "js",
     "fonts",
     "tokens",
-    "motivos",
-    "iconos",
+    "motifs",
+    "icons",
     "DESIGN.md"
   ],
   "peerDependencies": {

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<title>Web page · Cenit</title>
+<link rel="stylesheet" href="../css/cenit.css">
+<script src="lib/react.production.min.js"></script>
+<script src="lib/react-dom.production.min.js"></script>
+<script src="../js/cenit.js"></script>
+<script src="photos.js"></script>
+</head>
+<body style="margin:0">
+<style>body{margin:0}#r{width:1200px;min-height:3272px}
+.sel{padding:20px 56px}.hi{padding:56px;display:flex;flex-direction:column;height:100%}.hi h1{margin-top:auto;font-size:100px}.nv .cenit-navbar{padding:0 56px;}
+.foto{position:absolute;width:560px;right:-90px;top:130px}.baj{display:grid;gap:24px;justify-items:start;margin-top:24px}.baj p{max-width:330px;font-size:19px}
+.hora{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:end;padding:56px 56px 0 44px}.hora .cenit-numeral{font-size:300px;margin-bottom:-14px}.hora>div:last-child{padding-bottom:56px;display:grid;gap:18px;justify-items:start}.hora h2{font:300 44px/1.02 var(--font-sans);letter-spacing:-.04em}.hora h2 b{font-weight:600}
+.dias{height:660px;display:grid;grid-template-columns:380px 1fr;gap:48px;padding:72px 56px 0}.dias h2{font:300 68px/.95 var(--font-sans);letter-spacing:-.05em;margin:0 0 24px}.dias h2 b{font-weight:700}
+</style>
+<div id="r" class="cenit-page"></div>
+<script>
+var h=React.createElement,I=window.Cenit;
+var coffee=PHOTOS.coffee,cat=PHOTOS.cat,rocket=PHOTOS.rocket;
+function ev(t,l,f){return [h('span',{className:'cenit-note',key:1},t),h('strong',{key:2},l,' ',h('b',null,f))];}
+function P(){var s=React.useState('Iris');return h('div',{'data-palette':s[0].toLowerCase()},
+h('div',{className:'sel'},h(I.Segmented,{label:'Palette',options:['Iris','Medusa','Selva','Aqua','Cobalto','Grafito'],value:s[0],onChange:s[1]})),
+h('div',{className:'nv'},h(I.Navbar,{brand:'Ronda',links:[{text:'Events',current:true},{text:'Venues'},{text:'Magazine'}]})),
+h('div',{className:'hero'},h(I.Scene,{shape:'discs',background:'cool',height:760},h('div',{className:'foto'},h(I.Photo,{src:rocket,alt:'Rocket launching at night',treatment:'warm',shape:'circle',ratio:'1',brightness:6})),h('div',{className:'hi',style:{position:'relative'}},h('h1',{className:'cenit-xl'},'Step out,',h('br'),h('b',null,'it\'s movie',h('br'),'night')),h('div',{className:'baj'},h('p',{className:'cenit-text'},'Big screen, blankets and free entry.'),h(I.Button,{size:'l',iconEnd:'arrow'},'Book a seat'))))),
+h(I.Fill,{color:'warm'},h('div',{className:'hora'},h('div',{className:'cenit-numeral'},'20:00'),h('div',null,h('p',{className:'cenit-note'},'Saturday, January 9'),h('h2',null,'Patio Norte, ',h('b',null,'doors at seven')),h(I.Button,{variant:'text',icon:'pin'},'Getting there')))),
+h(I.Mosaic,{cols:6,cell:200,cells:[
+ {src:coffee,alt:'Coffee cup',treatment:'halftone',contrast:25,colSpan:2,rowSpan:2},{content:ev('Sat 11:00','Coffee','workshop'),colSpan:2},{figure:'quarter',background:'mid',color:'cool',turn:2},{figure:'circle',background:'vivid',color:'warm',radius:34},
+ {figure:'arch',background:'cool',color:'mid'},{figure:'quarter',background:'warm',color:'deep'},{content:ev('Sun 10:00','Adopt','in the park'),background:'mid',colSpan:2},
+ {figure:'half',background:'paper',color:'vivid'},{content:ev('Sat 22:30','Jazz','on the rooftop'),background:'cool',colSpan:2},{figure:'quarter',background:'vivid',color:'cool',turn:1},{src:cat,alt:'Cat looking at the camera',treatment:'levels',contrast:25,colSpan:2,rowSpan:2},
+ {figure:'quarter',background:'warm',color:'paper',turn:3},{figure:'ring',background:'paper',color:'cool'},{content:[h('span',{className:'cenit-note',key:1},'more plans'),h('span',{className:'n',key:2},'12')],background:'vivid',colSpan:1},{figure:'leaf',background:'mid',color:'deep'}]}),
+h('div',{className:'dias'},h('div',null,h('h2',null,'Saturday ',h('b',null,'owns the week')),h('p',{className:'cenit-text'},'Events per day. Tap one to see what is on.'),h('p',{className:'cenit-note',style:{marginTop:12}},'Sample figures')),h(I.Pillars,{title:'Events per day',data:[{label:'Mon',value:6},{label:'Tue',value:9},{label:'Wed',value:12},{label:'Thu',value:18,tone:'warm'},{label:'Fri',value:27,tone:'warm'},{label:'Sat',value:34,tone:'vivid'},{label:'Sun',value:22,tone:'cool'}]})),
+h(I.Footer,{brand:'Ronda',color:'deep',note:'Guadalajara, 2027',groups:[{title:'Explore',links:['Events','Venues','Magazine']},{title:'Help',links:['Contact','Privacy']}]}));}
+
+ReactDOM.createRoot(document.getElementById('r')).render(h(P));
+</script>
+</body>
+</html>

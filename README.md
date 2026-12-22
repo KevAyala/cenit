@@ -1,8 +1,8 @@
 # Cenit
 
-Design system for websites, apps and slides. 42 components in HTML and React, 6 color combinations, light and dark themes. Class and prop names are in Spanish.
+Design system for websites, apps and slides. 42 components in HTML and React, 6 palettes, light and dark themes.
 
-![The same cover in all six color combinations](capturas/combinaciones.png)
+![The same cover in all six palettes](screenshots/palettes.png)
 
 ## With an AI
 
@@ -16,21 +16,21 @@ npx skills add KevAyala/cenit
 
 **ChatGPT, Gemini or any other chat:** attach `DESIGN.md` and `css/cenit.css`, and paste:
 
-> Design with the Cenit system. Follow DESIGN.md and use the classes in cenit.css. Load the Sora font from Google Fonts. Pick one color combination and one motif. Give me one HTML file.
+> Design with the Cenit system. Follow DESIGN.md and use the classes in cenit.css. Load the Sora font from Google Fonts. Pick one palette and one motif. Give me one HTML file.
 
 ## In HTML
 
 ```html
-<html lang="en" data-theme="papel">
+<html lang="en" data-theme="paper">
 <link rel="stylesheet" href="css/cenit.css">
-<div class="cenit-hoja" data-combo="iris">
+<div class="cenit-page" data-palette="iris">
   <h1 class="cenit-display">Three plans and <b>no overlaps</b></h1>
-  <button class="cenit-boton">Book a seat</button>
+  <button class="cenit-button">Book a seat</button>
 </div>
 ```
 
-- `data-theme`: `papel` (light), `noche` (dark)
-- `data-combo`: `iris`, `medusa`, `selva`, `aqua`, `cobalto`, `grafito`
+- `data-theme`: `paper` (light), `night` (dark)
+- `data-palette`: `iris`, `medusa`, `selva`, `aqua`, `cobalto`, `grafito`
 
 ## In React
 
@@ -39,7 +39,7 @@ npm install github:KevAyala/cenit
 ```
 
 ```jsx
-import { Escena, Boton } from 'cenit';
+import { Scene, Button } from 'cenit';
 import 'cenit/cenit.css';
 ```
 
@@ -52,9 +52,9 @@ import 'cenit/cenit.css';
 | `docs/components.md` | HTML for every component |
 | `css/`, `js/`, `fonts/` | Styles, React components and typeface |
 | `tokens/` | Colors and sizes as JSON |
-| `motivos/`, `iconos/` | SVG graphics |
-| `ejemplos/index.html` | Catalog; opens with no install |
+| `motifs/`, `icons/` | SVG graphics |
+| `examples/index.html` | Catalog; opens with no install |
 
 ## License
 
-[MIT](LICENSE). Sora: [OFL](fonts/OFL.txt). Photos: [credits](ejemplos/fotos/CREDITS.md).
+[MIT](LICENSE). Sora: [OFL](fonts/OFL.txt). Photos: [credits](examples/photos/CREDITS.md).

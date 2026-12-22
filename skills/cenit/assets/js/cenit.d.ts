@@ -1,90 +1,90 @@
 import * as React from 'react';
-type Tono = 'frio' | 'medio' | 'calido' | 'intenso' | 'hondo' | 'gris' | 'gris-oscuro' | 'tinta';
-type Combo = 'iris' | 'medusa' | 'selva' | 'aqua' | 'cobalto' | 'grafito';
-export interface TituloProps { kicker?: string; ligera: string; fuerte: string; nivel?: 'h1' | 'h2' | 'h3'; }
-export interface CifraProps { valor: string; texto: string; tono?: 'frio' | 'intenso' | 'tinta' | 'gris'; tamano?: 'l' | 'm'; }
+type Tone = 'cool' | 'mid' | 'warm' | 'vivid' | 'deep' | 'gray' | 'gray-dark' | 'ink';
+type Palette = 'iris' | 'medusa' | 'selva' | 'aqua' | 'cobalto' | 'grafito';
+export interface HeadingProps { kicker?: string; light: string; strong: string; level?: 'h1' | 'h2' | 'h3'; }
+export interface StatProps { value: string; text: string; tone?: 'cool' | 'vivid' | 'ink' | 'gray'; size?: 'l' | 'm'; }
 /** Without groups it draws the original rings; with groups (outside in), the area of each ring is its value. */
-export interface AnillosProps { grupos?: { valor: number; color: Tono; fuerza?: number }[]; texto?: string; combo?: Combo; }
-export interface PuntosProps { etiqueta: string; valor: number; nota?: string; tono?: Tono; }
-export interface BarrasProps { datos: { texto: string; valor: number; mostrar?: string; tono?: Tono }[]; max?: number; }
-export interface ColumnaProps { titulo: string; tono?: Tono; children?: React.ReactNode; }
-export interface EtiquetaProps { titulo: string; detalle?: string; numero?: string | number; tono?: Tono; }
-export interface EstadoProps { nivel: 'orden' | 'revisar' | 'atender' | 'duda'; rotulo?: string; ligera: string; fuerte: string; texto: string; children?: React.ReactNode; }
-export interface BotonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> { variante?: 'primario' | 'color' | 'contorno' | 'texto' | 'peligro'; tamano?: 's' | 'l'; icono?: string; iconoFin?: string; cargando?: boolean; ancho?: boolean; }
-export interface CampoProps extends React.InputHTMLAttributes<HTMLInputElement> { etiqueta: string; ayuda?: string; error?: string; }
-export interface IconoProps { nombre: string; tamano?: number; texto?: string; }
-export interface MotivoProps { forma?: 'anillos' | 'eclipse' | 'arcos' | 'mosaico' | 'ondas' | 'orbitas' | 'rejilla' | 'pilares'; combo?: Combo; invertir?: boolean; texto?: string; }
-export interface BotonIconoProps extends React.ButtonHTMLAttributes<HTMLButtonElement> { icono: string; texto: string; }
-export interface SegmentoProps { etiqueta: string; opciones: string[]; valor?: string; alCambiar?: (o: string) => void; }
-export interface AreaTextoProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> { etiqueta: string; ayuda?: string; }
-export interface SelectorProps extends React.SelectHTMLAttributes<HTMLSelectElement> { etiqueta: string; opciones: string[]; }
-export interface OpcionProps extends React.InputHTMLAttributes<HTMLInputElement> { etiqueta: string; type?: 'checkbox' | 'radio'; }
-export interface InterruptorProps { etiqueta: string; activo?: boolean; alCambiar?: (x: boolean) => void; }
-export interface DeslizadorProps extends React.InputHTMLAttributes<HTMLInputElement> { etiqueta: string; value: number; unidad?: string; }
-export interface NavegacionProps { marca: string; enlaces: { texto: string; href?: string; actual?: boolean }[]; children?: React.ReactNode; }
-export interface PestanasProps { inicial?: number; pestanas: { titulo: string; contenido: React.ReactNode }[]; }
-export interface MigasProps { ruta: string[]; }
-export interface PaginacionProps { total: number; pagina?: number; alCambiar?: (n: number) => void; }
-export interface BarraAppProps { secciones: { icono: string; texto: string }[]; actual?: number; etiqueta?: string; alCambiar?: (i: number) => void; }
-export interface PieDePaginaProps { color?: 'frio' | 'medio' | 'calido' | 'hondo'; marca: string; nota: string; grupos: { titulo: string; enlaces: string[] }[]; }
-export interface TarjetaProps { titulo: string; meta?: string; texto?: string; media?: React.ReactNode; href?: string; caja?: boolean; children?: React.ReactNode; }
-export interface InsigniaProps { variante?: 'llena' | 'linea'; icono?: string; children: React.ReactNode; }
-export interface AcordeonProps { preguntas: { titulo: string; texto: string }[]; abierto?: boolean; }
-export interface CitaProps { ligera: string; fuerte: string; autor: string; }
-export interface TablaProps { titulo: string; columnas: (string | { titulo: string; numero?: boolean })[]; filas: React.ReactNode[][]; }
-export interface ProgresoProps { etiqueta: string; valor: number; }
-export interface LineaProps { titulo: string; etiquetas: string[]; series: { nombre: string; valores: number[]; tono?: Tono }[]; }
-export interface AvisoProps { nivel?: 'info' | 'orden' | 'revisar' | 'atender'; titulo: string; texto: string; }
-export interface DialogoProps { tono?: 'frio' | 'medio' | 'calido' | 'hondo'; abierto?: boolean; fijo?: boolean; ligera: string; fuerte: string; texto: string; alCerrar?: () => void; children?: React.ReactNode; }
-export interface CargaProps { lineas?: 1 | 2 | 3; }
-export interface VacioProps { forma?: string; ligera: string; fuerte: string; texto: string; children?: React.ReactNode; }
-export interface ImagenProps { src: string; alt: string; tratamiento?: 'natural' | 'gris' | 'duotono' | 'calido' | 'mezcla' | 'niveles' | 'trama'; forma?: 'recta' | 'circulo' | 'arco' | 'hoja' | 'cuarto'; combo?: Combo; proporcion?: string; pie?: string; brillo?: number; contraste?: number; trama?: number; }
-export interface EditorImagenProps { src: string; }
-type Color = 'papel' | 'frio' | 'medio' | 'calido' | 'intenso' | 'hondo';
-export interface FondoProps { color?: Color; alto?: number | string; combo?: Combo; children?: React.ReactNode; }
-export interface EscenaProps { forma?: 'discos' | 'eclipse' | 'arcos' | 'anillos' | 'ondas' | 'rejilla'; fondo?: Color; alto?: number | string; combo?: Combo; children?: React.ReactNode; }
-export interface MosaicoProps { cols: number; celda: number; combo?: Combo; celdas: { ancho?: number; alto?: number; fondo?: Color; figura?: 'cuarto' | 'medio' | 'hoja' | 'triangulo' | 'arco' | 'circulo' | 'anillo'; color?: Color; giro?: 0 | 1 | 2 | 3; radio?: number; src?: string; alt?: string; tratamiento?: string; contenido?: React.ReactNode }[]; }
-export interface PilaresProps { titulo: string; datos: { etiqueta: string; valor: number; mostrar?: string; tono?: Tono }[]; }
+export interface RingsProps { groups?: { value: number; color: Tone; strength?: number }[]; text?: string; palette?: Palette; }
+export interface DotsProps { label: string; value: number; note?: string; tone?: Tone; }
+export interface BarsProps { data: { text: string; value: number; display?: string; tone?: Tone }[]; max?: number; }
+export interface ColumnProps { title: string; tone?: Tone; children?: React.ReactNode; }
+export interface MarkerProps { title: string; detail?: string; number?: string | number; tone?: Tone; }
+export interface StatusProps { level: 'ok' | 'review' | 'act' | 'unsure'; label?: string; light: string; strong: string; text: string; children?: React.ReactNode; }
+export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> { variant?: 'primary' | 'color' | 'outline' | 'text' | 'danger'; size?: 's' | 'l'; icon?: string; iconEnd?: string; loading?: boolean; wide?: boolean; }
+export interface FieldProps extends React.InputHTMLAttributes<HTMLInputElement> { label: string; hint?: string; error?: string; }
+export interface IconProps { name: string; size?: number; text?: string; }
+export interface MotifProps { shape?: 'rings' | 'eclipse' | 'arches' | 'mosaic' | 'waves' | 'orbits' | 'grid' | 'pillars'; palette?: Palette; invert?: boolean; text?: string; }
+export interface IconButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> { icon: string; text: string; }
+export interface SegmentedProps { label: string; options: string[]; value?: string; onChange?: (o: string) => void; }
+export interface TextAreaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> { label: string; hint?: string; }
+export interface SelectProps extends React.SelectHTMLAttributes<HTMLSelectElement> { label: string; options: string[]; }
+export interface ChoiceProps extends React.InputHTMLAttributes<HTMLInputElement> { label: string; type?: 'checkbox' | 'radio'; }
+export interface SwitchProps { label: string; on?: boolean; onChange?: (x: boolean) => void; }
+export interface SliderProps extends React.InputHTMLAttributes<HTMLInputElement> { label: string; value: number; unit?: string; }
+export interface NavbarProps { brand: string; links: { text: string; href?: string; current?: boolean }[]; children?: React.ReactNode; }
+export interface TabsProps { initial?: number; tabs: { title: string; content: React.ReactNode }[]; }
+export interface BreadcrumbsProps { path: string[]; }
+export interface PaginationProps { total: number; page?: number; onChange?: (n: number) => void; }
+export interface TabBarProps { sections: { icon: string; text: string }[]; current?: number; label?: string; onChange?: (i: number) => void; }
+export interface FooterProps { color?: 'cool' | 'mid' | 'warm' | 'deep'; brand: string; note: string; groups: { title: string; links: string[] }[]; }
+export interface CardProps { title: string; meta?: string; text?: string; media?: React.ReactNode; href?: string; boxed?: boolean; children?: React.ReactNode; }
+export interface BadgeProps { variant?: 'solid' | 'outline'; icon?: string; children: React.ReactNode; }
+export interface AccordionProps { items: { title: string; text: string }[]; open?: boolean; }
+export interface QuoteProps { light: string; strong: string; author: string; }
+export interface TableProps { title: string; columns: (string | { title: string; number?: boolean })[]; rows: React.ReactNode[][]; }
+export interface ProgressProps { label: string; value: number; }
+export interface LineChartProps { title: string; labels: string[]; series: { name: string; values: number[]; tone?: Tone }[]; }
+export interface NoticeProps { level?: 'info' | 'ok' | 'review' | 'act'; title: string; text: string; }
+export interface DialogProps { tone?: 'cool' | 'mid' | 'warm' | 'deep'; open?: boolean; inline?: boolean; light: string; strong: string; text: string; onClose?: () => void; children?: React.ReactNode; }
+export interface SkeletonProps { lines?: 1 | 2 | 3; }
+export interface EmptyStateProps { shape?: string; light: string; strong: string; text: string; children?: React.ReactNode; }
+export interface PhotoProps { src: string; alt: string; treatment?: 'natural' | 'gray' | 'duotone' | 'warm' | 'blend' | 'levels' | 'halftone'; shape?: 'rect' | 'circle' | 'arch' | 'leaf' | 'quarter'; palette?: Palette; ratio?: string; caption?: string; brightness?: number; contrast?: number; dotSize?: number; }
+export interface PhotoEditorProps { src: string; }
+type Color = 'paper' | 'cool' | 'mid' | 'warm' | 'vivid' | 'deep';
+export interface FillProps { color?: Color; height?: number | string; palette?: Palette; children?: React.ReactNode; }
+export interface SceneProps { shape?: 'discs' | 'eclipse' | 'arches' | 'rings' | 'waves' | 'grid'; background?: Color; height?: number | string; palette?: Palette; children?: React.ReactNode; }
+export interface MosaicProps { cols: number; cell: number; palette?: Palette; cells: { colSpan?: number; rowSpan?: number; background?: Color; figure?: 'quarter' | 'half' | 'leaf' | 'triangle' | 'arch' | 'circle' | 'ring'; color?: Color; turn?: 0 | 1 | 2 | 3; radius?: number; src?: string; alt?: string; treatment?: string; content?: React.ReactNode }[]; }
+export interface PillarsProps { title: string; data: { label: string; value: number; display?: string; tone?: Tone }[]; }
 
-export function Escena(props: EscenaProps): React.ReactElement | null;
-export function Mosaico(props: MosaicoProps): React.ReactElement | null;
-export function Motivo(props: MotivoProps): React.ReactElement | null;
-export function Anillos(props: AnillosProps): React.ReactElement | null;
-export function Fondo(props: FondoProps): React.ReactElement | null;
-export function Imagen(props: ImagenProps): React.ReactElement | null;
-export function EditorImagen(props: EditorImagenProps): React.ReactElement | null;
-export function Icono(props: IconoProps): React.ReactElement | null;
-export function Boton(props: BotonProps): React.ReactElement | null;
-export function BotonIcono(props: BotonIconoProps): React.ReactElement | null;
-export function Segmento(props: SegmentoProps): React.ReactElement | null;
-export function Campo(props: CampoProps): React.ReactElement | null;
-export function AreaTexto(props: AreaTextoProps): React.ReactElement | null;
-export function Selector(props: SelectorProps): React.ReactElement | null;
-export function Opcion(props: OpcionProps): React.ReactElement | null;
-export function Interruptor(props: InterruptorProps): React.ReactElement | null;
-export function Deslizador(props: DeslizadorProps): React.ReactElement | null;
-export function Navegacion(props: NavegacionProps): React.ReactElement | null;
-export function Pestanas(props: PestanasProps): React.ReactElement | null;
-export function Migas(props: MigasProps): React.ReactElement | null;
-export function Paginacion(props: PaginacionProps): React.ReactElement | null;
-export function BarraApp(props: BarraAppProps): React.ReactElement | null;
-export function PieDePagina(props: PieDePaginaProps): React.ReactElement | null;
-export function Titulo(props: TituloProps): React.ReactElement | null;
-export function Tarjeta(props: TarjetaProps): React.ReactElement | null;
-export function Columna(props: ColumnaProps): React.ReactElement | null;
-export function Insignia(props: InsigniaProps): React.ReactElement | null;
-export function Etiqueta(props: EtiquetaProps): React.ReactElement | null;
-export function Acordeon(props: AcordeonProps): React.ReactElement | null;
-export function Cita(props: CitaProps): React.ReactElement | null;
-export function Cifra(props: CifraProps): React.ReactElement | null;
-export function Barras(props: BarrasProps): React.ReactElement | null;
-export function Pilares(props: PilaresProps): React.ReactElement | null;
-export function Linea(props: LineaProps): React.ReactElement | null;
-export function Puntos(props: PuntosProps): React.ReactElement | null;
-export function Progreso(props: ProgresoProps): React.ReactElement | null;
-export function Tabla(props: TablaProps): React.ReactElement | null;
-export function Estado(props: EstadoProps): React.ReactElement | null;
-export function Aviso(props: AvisoProps): React.ReactElement | null;
-export function Dialogo(props: DialogoProps): React.ReactElement | null;
-export function Carga(props: CargaProps): React.ReactElement | null;
-export function Vacio(props: VacioProps): React.ReactElement | null;
+export function Scene(props: SceneProps): React.ReactElement | null;
+export function Mosaic(props: MosaicProps): React.ReactElement | null;
+export function Motif(props: MotifProps): React.ReactElement | null;
+export function Rings(props: RingsProps): React.ReactElement | null;
+export function Fill(props: FillProps): React.ReactElement | null;
+export function Photo(props: PhotoProps): React.ReactElement | null;
+export function PhotoEditor(props: PhotoEditorProps): React.ReactElement | null;
+export function Icon(props: IconProps): React.ReactElement | null;
+export function Button(props: ButtonProps): React.ReactElement | null;
+export function IconButton(props: IconButtonProps): React.ReactElement | null;
+export function Segmented(props: SegmentedProps): React.ReactElement | null;
+export function Field(props: FieldProps): React.ReactElement | null;
+export function TextArea(props: TextAreaProps): React.ReactElement | null;
+export function Select(props: SelectProps): React.ReactElement | null;
+export function Choice(props: ChoiceProps): React.ReactElement | null;
+export function Switch(props: SwitchProps): React.ReactElement | null;
+export function Slider(props: SliderProps): React.ReactElement | null;
+export function Navbar(props: NavbarProps): React.ReactElement | null;
+export function Tabs(props: TabsProps): React.ReactElement | null;
+export function Breadcrumbs(props: BreadcrumbsProps): React.ReactElement | null;
+export function Pagination(props: PaginationProps): React.ReactElement | null;
+export function TabBar(props: TabBarProps): React.ReactElement | null;
+export function Footer(props: FooterProps): React.ReactElement | null;
+export function Heading(props: HeadingProps): React.ReactElement | null;
+export function Card(props: CardProps): React.ReactElement | null;
+export function Column(props: ColumnProps): React.ReactElement | null;
+export function Badge(props: BadgeProps): React.ReactElement | null;
+export function Marker(props: MarkerProps): React.ReactElement | null;
+export function Accordion(props: AccordionProps): React.ReactElement | null;
+export function Quote(props: QuoteProps): React.ReactElement | null;
+export function Stat(props: StatProps): React.ReactElement | null;
+export function Bars(props: BarsProps): React.ReactElement | null;
+export function Pillars(props: PillarsProps): React.ReactElement | null;
+export function LineChart(props: LineChartProps): React.ReactElement | null;
+export function Dots(props: DotsProps): React.ReactElement | null;
+export function Progress(props: ProgressProps): React.ReactElement | null;
+export function Table(props: TableProps): React.ReactElement | null;
+export function Status(props: StatusProps): React.ReactElement | null;
+export function Notice(props: NoticeProps): React.ReactElement | null;
+export function Dialog(props: DialogProps): React.ReactElement | null;
+export function Skeleton(props: SkeletonProps): React.ReactElement | null;
+export function EmptyState(props: EmptyStateProps): React.ReactElement | null;
