@@ -1,7 +1,7 @@
 {
   "name": "cenit",
   "version": "1.0.0",
-  "description": "Sistema de diseño editorial: un disco, una línea y seis combinaciones de color.",
+  "description": "Editorial design system: a disc, a line and six color combinations.",
   "license": "MIT",
   "author": "Kev Ayala",
   "repository": "github:KevAyala/cenit",

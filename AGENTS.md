@@ -1,9 +1,9 @@
-# Instrucciones para agentes
+# Instructions for agents
 
-Este repositorio es el sistema de diseño **Cenit**.
+This repository is the **Cenit** design system.
 
-- Si vas a **usar** Cenit para diseñar algo, sigue `skills/cenit/SKILL.md`.
-- Si vas a **modificar** el sistema, `css/`, `js/`, `fonts/`, `tokens/`, `motivos/`, `iconos/`, `docs/componentes.md` y `DESIGN.md` son los originales. `skills/cenit/` lleva una copia para que la skill funcione sola: actualiza las dos.
-- Valida `DESIGN.md` con `npx @google/design.md lint DESIGN.md`.
-- Revisa `ejemplos/index.html` en Papel y en Noche después de cada cambio.
-- Las clases y las props están en español. Mantén ese criterio.
+- To **use** Cenit to design something, follow `skills/cenit/SKILL.md`.
+- To **change** the system, the originals are `css/`, `js/`, `fonts/`, `tokens/`, `motivos/`, `iconos/`, `docs/components.md` and `DESIGN.md`. `skills/cenit/` holds a copy so the skill works on its own: update both.
+- Validate `DESIGN.md` with `npx @google/design.md lint DESIGN.md`.
+- Check `ejemplos/index.html` in Papel and Noche after every change.
+- Documentation is in English. Class and prop names are in Spanish. Keep it that way.

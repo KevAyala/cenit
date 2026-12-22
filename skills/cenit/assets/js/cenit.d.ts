@@ -3,7 +3,7 @@ type Tono = 'frio' | 'medio' | 'calido' | 'intenso' | 'hondo' | 'gris' | 'gris-o
 type Combo = 'iris' | 'medusa' | 'selva' | 'aqua' | 'cobalto' | 'grafito';
 export interface TituloProps { kicker?: string; ligera: string; fuerte: string; nivel?: 'h1' | 'h2' | 'h3'; }
 export interface CifraProps { valor: string; texto: string; tono?: 'frio' | 'intenso' | 'tinta' | 'gris'; tamano?: 'l' | 'm'; }
-/** Sin grupos dibuja los anillos originales; con grupos (de afuera hacia adentro) el área de cada anillo es su valor. */
+/** Without groups it draws the original rings; with groups (outside in), the area of each ring is its value. */
 export interface AnillosProps { grupos?: { valor: number; color: Tono; fuerza?: number }[]; texto?: string; combo?: Combo; }
 export interface PuntosProps { etiqueta: string; valor: number; nota?: string; tono?: Tono; }
 export interface BarrasProps { datos: { texto: string; valor: number; mostrar?: string; tono?: Tono }[]; max?: number; }

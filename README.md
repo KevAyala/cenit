@@ -1,12 +1,10 @@
 # Cenit
 
-[English](README.en.md)
+Design system for websites, apps and slides. 42 components in HTML and React, 6 color combinations, light and dark themes. Class and prop names are in Spanish.
 
-Sistema de diseño para web, apps y presentaciones. 42 componentes en HTML y React, 6 combinaciones de color, tema claro y oscuro.
+![The same cover in all six color combinations](capturas/combinaciones.png)
 
-![La misma portada en las seis combinaciones de color](capturas/combinaciones.png)
-
-## Con una IA
+## With an AI
 
 **Claude Code, Codex, Cursor:**
 
@@ -14,27 +12,27 @@ Sistema de diseño para web, apps y presentaciones. 42 componentes en HTML y Rea
 npx skills add KevAyala/cenit
 ```
 
-**Claude web o app:** comprime `skills/cenit` y súbela como skill.
+**Claude web or app:** zip `skills/cenit` and upload it as a skill.
 
-**ChatGPT, Gemini u otro chat:** adjunta `DESIGN.md` y `css/cenit.css`, y pega:
+**ChatGPT, Gemini or any other chat:** attach `DESIGN.md` and `css/cenit.css`, and paste:
 
-> Diseña con el sistema Cenit. Sigue DESIGN.md y usa las clases de cenit.css. Carga la letra Sora desde Google Fonts. Elige una combinación de color y un motivo. Entrégame un archivo HTML.
+> Design with the Cenit system. Follow DESIGN.md and use the classes in cenit.css. Load the Sora font from Google Fonts. Pick one color combination and one motif. Give me one HTML file.
 
-## En HTML
+## In HTML
 
 ```html
-<html lang="es" data-theme="papel">
+<html lang="en" data-theme="papel">
 <link rel="stylesheet" href="css/cenit.css">
 <div class="cenit-hoja" data-combo="iris">
-  <h1 class="cenit-display">Tres planes y <b>ninguno se encima</b></h1>
-  <button class="cenit-boton">Reservar lugar</button>
+  <h1 class="cenit-display">Three plans and <b>no overlaps</b></h1>
+  <button class="cenit-boton">Book a seat</button>
 </div>
 ```
 
-- `data-theme`: `papel`, `noche`
+- `data-theme`: `papel` (light), `noche` (dark)
 - `data-combo`: `iris`, `medusa`, `selva`, `aqua`, `cobalto`, `grafito`
 
-## En React
+## In React
 
 ```bash
 npm install github:KevAyala/cenit
@@ -45,18 +43,18 @@ import { Escena, Boton } from 'cenit';
 import 'cenit/cenit.css';
 ```
 
-## Archivos
+## Files
 
-| Ruta | Qué es |
+| Path | What it is |
 |---|---|
-| `DESIGN.md` | Reglas de diseño para la IA |
-| `skills/cenit/` | Skill completa, lista para instalar |
-| `docs/componentes.md` | HTML de cada componente |
-| `css/`, `js/`, `fonts/` | Estilos, componentes de React y tipografía |
-| `tokens/` | Colores y medidas en JSON |
-| `motivos/`, `iconos/` | Gráficos en SVG |
-| `ejemplos/index.html` | Catálogo; se abre sin instalar nada |
+| `DESIGN.md` | Design rules for the AI |
+| `skills/cenit/` | Complete skill, ready to install |
+| `docs/components.md` | HTML for every component |
+| `css/`, `js/`, `fonts/` | Styles, React components and typeface |
+| `tokens/` | Colors and sizes as JSON |
+| `motivos/`, `iconos/` | SVG graphics |
+| `ejemplos/index.html` | Catalog; opens with no install |
 
-## Licencia
+## License
 
-[MIT](LICENSE). Sora: [OFL](fonts/OFL.txt). Fotos: [créditos](ejemplos/fotos/CREDITOS.md).
+[MIT](LICENSE). Sora: [OFL](fonts/OFL.txt). Photos: [credits](ejemplos/fotos/CREDITS.md).

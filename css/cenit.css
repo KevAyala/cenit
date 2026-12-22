@@ -176,33 +176,33 @@
 .cenit-anillos{display:block;width:100%;height:auto}
 @keyframes cenit-sube{from{opacity:0;transform:translateY(16px)}}
 .cenit-sube{animation:cenit-sube 600ms cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*110ms)}
-/* ---- combinaciones ---- */
+/* ---- combinations ---- */
 .cenit-icono{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .cenit-motivo{display:block;width:100%;height:auto}
 .cenit-oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .t-frio{color:var(--frio)}.t-intenso{color:var(--intenso)}
 .cenit-hoja :focus-visible{outline:3px solid var(--azul);outline-offset:3px}
-/* botones */
+/* buttons */
 .cenit-boton-s{min-height:36px;padding:0 16px;font-size:14px}.cenit-boton-l{min-height:60px;padding:0 32px;font-size:18px}
 .cenit-boton-color{background:var(--frio);border-color:var(--frio)}.cenit-boton-color:hover{background:var(--tinta);border-color:var(--tinta)}
 .cenit-boton-peligro{background:var(--rojo-texto);border-color:var(--rojo-texto)}.cenit-boton-peligro:hover{background:var(--tinta);border-color:var(--tinta)}
 .cenit-boton:active{transform:translateY(1px)}
 .cenit-boton-ancho{width:100%}
 .cenit-giro{animation:cenit-giro 900ms linear infinite}@keyframes cenit-giro{to{transform:rotate(360deg)}}
-/* formularios */
+/* forms */
 .c-papel{background:var(--tarjeta);color:var(--tinta)}.c-frio{background:var(--frio);color:var(--sobre-color)}.c-hondo{background:var(--hondo);color:var(--sobre-color)}.c-medio{background:var(--medio);color:#16181b}.c-calido{background:var(--calido);color:#16181b}
 .cenit-pie{container-type:inline-size;overflow:hidden}
 .cenit-pie-a{display:flex;flex-wrap:wrap;gap:28px 72px;padding:44px 56px 0}.cenit-pie-a>.cenit-nota{margin-left:auto;font-size:15px}
 .cenit-pie nav{display:flex;flex-direction:column}.cenit-pie h3{font:300 22px/1.2 var(--font-sans);letter-spacing:-.03em;color:var(--tinta);margin:0 0 8px}
 .cenit-pie a{color:var(--tinta);font:600 16px/1.3 var(--font-sans);text-decoration:none;padding:6px 0}.cenit-pie a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .cenit-pie-m{font:300 calc(min(158cqw/var(--l),44cqw))/.8 var(--font-sans);letter-spacing:-.075em;color:var(--tinta);margin:56px 0 -.085em;padding-left:2cqw;white-space:nowrap}
-/* contenido */
-/* respuesta */
+/* content */
+/* feedback */
 .cenit-fila{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .cenit-carga{display:grid;gap:12px}.cenit-carga i{display:block;height:16px;background:var(--linea);opacity:.55}
 .cenit-vacio{display:grid;gap:14px;justify-items:start;grid-template-columns:120px 1fr;align-items:center;column-gap:28px}
 .cenit-vacio h3{font:300 34px/1.08 var(--font-sans);letter-spacing:-.03em}.cenit-vacio h3 b{font-weight:600}
-/* imagen */
+/* image */
 .cenit-img{margin:0;display:grid;gap:10px;min-width:0}.cenit-img-c{overflow:hidden;position:relative;background:var(--papel-2)}
 .cenit-img canvas,.cenit-img img{display:block;width:100%;height:100%;object-fit:cover}
 .f-circulo{border-radius:50%}.f-arco{border-radius:999px 999px 0 0}.f-pildora{border-radius:999px}.f-hoja{border-radius:0 50% 0 50%}.f-cuarto{border-radius:100% 0 0 0}
@@ -211,7 +211,7 @@
 .cenit-muestras button[aria-pressed=true]{box-shadow:0 0 0 3px var(--tinta)}.cenit-muestras i{height:100%}
 @media (prefers-reduced-motion:reduce){.cenit-giro{animation:none}.cenit-hoja *{transition:none!important}}
 @media (max-width:640px){.cenit-editor{grid-template-columns:1fr}.cenit-nav{flex-wrap:wrap;gap:0 24px}.cenit-nav strong{width:100%}.cenit-tabs{gap:28px}.cenit-tabs button{font-size:20px}}
-/* ---- escala: el gráfico como estructura ---- */
+/* ---- scale: graphics as structure ---- */
 .cenit-fondo{position:relative;overflow:hidden;--_c:#16181b;--_f:var(--papel)}
 .cenit-fondo[data-fondo=frio]{--_c:var(--sobre-color);--_f:var(--frio)}.cenit-fondo[data-fondo=intenso]{--_c:var(--sobre-color);--_f:var(--intenso)}.cenit-fondo[data-fondo=hondo]{--_c:var(--sobre-color);--_f:var(--hondo)}
 .cenit-fondo[data-fondo=medio]{--_f:var(--medio)}.cenit-fondo[data-fondo=calido]{--_f:var(--calido)}
@@ -232,9 +232,9 @@
 .cenit-pilares{display:flex;gap:2.2%;align-items:flex-end;height:100%}
 .cenit-pilares>div{flex:1;border-radius:999px 999px 0 0;display:flex;flex-direction:column;align-items:center;padding-top:26px;gap:4px;min-width:0}
 .cenit-pilares b{font:600 28px/1 var(--font-sans);letter-spacing:-.04em}.cenit-pilares span{font:500 13px/1.3 var(--font-sans)}
-/* ---- horizonte y fase ---- */
+/* ---- horizon and phase ---- */
 .cenit-fase{width:14px;height:14px;flex:none;display:block;overflow:visible}
-/* lo activo: gana peso y un disco asoma sobre la línea, a todo el ancho de la palabra y sin tocarla */
+/* active item: gains weight and a disc rises over the line, as wide as the word and never touching it */
 .cenit-h{position:relative;overflow:hidden;display:inline-grid;align-content:center;justify-items:center;border:0;background:none;color:var(--tinta-2);text-decoration:none;cursor:pointer;padding:0;font-family:var(--font-sans);font-weight:400;transition:color 200ms}
 .cenit-h>span{display:grid}.cenit-h>span::after{content:attr(data-t);height:0;visibility:hidden;overflow:hidden;font-weight:600}
 .cenit-h::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--_a,11px);background:var(--marca,var(--intenso));clip-path:ellipse(57.7% 200% at 50% 200%);transform:translateY(101%);transition:transform 380ms cubic-bezier(.2,.8,.2,1)}
@@ -263,7 +263,7 @@
 .cenit-segmento button:hover{background:var(--linea)}.cenit-segmento button[aria-pressed=true]{background:var(--tinta);color:var(--papel);font-weight:600}
 .cenit-bi{width:44px;height:44px;border-radius:50%;border:1px solid var(--tinta);background:none;color:var(--tinta);display:inline-grid;place-items:center;cursor:pointer;padding:0;transition:background-color 160ms}
 .cenit-bi:hover,.cenit-bi[aria-pressed=true]{background:var(--tinta);color:var(--papel)}
-/* formularios: se escribe sobre la línea */
+/* forms: you type on the line */
 .cenit-campo{display:flex;flex-direction:column;gap:4px;min-width:0}
 .cenit-campo label{font:600 13px/1.4 var(--font-sans);color:var(--tinta)}
 .cenit-campo :is(input,textarea,select){font:300 22px/1.35 var(--font-sans);letter-spacing:-.02em;width:100%;padding:8px 0 12px;border:0;border-bottom:1px solid var(--tinta);border-radius:0;background:none;color:var(--tinta);appearance:none;transition:box-shadow 160ms}
@@ -289,7 +289,7 @@
 .cenit-desliza input::-moz-range-thumb{width:32px;height:16px;border:0;border-radius:16px 16px 0 0;background:var(--frio);transform:translateY(2px)}
 .cenit-desliza input:hover::-webkit-slider-thumb{transform:scale(1.15)}
 .cenit-progreso{display:grid;gap:12px}.cenit-progreso div{height:3px;background:linear-gradient(var(--tinta),var(--tinta)) 0 100%/100% 1px no-repeat}.cenit-progreso i{display:block;height:100%;background:var(--frio);transition:width 400ms}
-/* contenido */
+/* content */
 .cenit-tarjeta{display:flex;flex-direction:column;gap:6px;color:var(--tinta);text-decoration:none;min-width:0}
 .cenit-tarjeta>.cenit-img{margin-bottom:12px}.cenit-tarjeta h3{font:600 20px/1.2 var(--font-sans);letter-spacing:-.025em}
 .cenit-tarjeta-caja{border:1px solid var(--linea);padding:24px}
@@ -314,7 +314,7 @@
 .cenit-columna h3{font:300 28px/1.1 var(--font-sans);letter-spacing:-.035em;color:var(--tinta)}
 .cenit-etiqueta{display:inline-grid;grid-template-columns:auto auto;column-gap:10px;align-items:center;margin-right:28px}
 .cenit-etiqueta i{width:12px;height:12px;border-radius:50%}.cenit-etiqueta strong{font:600 15px/1.4 var(--font-sans);letter-spacing:-.01em;color:var(--tinta)}.cenit-etiqueta strong em{font-style:normal;font-weight:300;margin-right:.35em}.cenit-etiqueta .cenit-nota{grid-column:2}
-/* datos */
+/* data */
 .cenit-puntos{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start}
 .cenit-puntos-n{display:grid;gap:6px}.cenit-puntos-n b{font:300 48px/.9 var(--font-sans);letter-spacing:-.05em;color:var(--tinta)}
 .cenit-puntos-g{display:grid;grid-template-columns:repeat(auto-fill,9px);gap:8px;max-width:332px;padding-top:4px}.cenit-puntos-g i{width:9px;height:9px;border-radius:50%;background:var(--_t)}.cenit-puntos-g .aro{background:none;box-shadow:inset 0 0 0 1px var(--tinta)}
@@ -322,7 +322,7 @@
 .cenit-barras .cenit-barra:first-child{border-top:1px solid var(--tinta)}.cenit-barras .cenit-barra:last-child{border-bottom-color:var(--tinta)}
 .cenit-barra b{font:300 28px/1 var(--font-sans);letter-spacing:-.04em;text-align:right}.cenit-barra div{height:6px}
 .cenit-linea svg{display:block;width:100%;height:auto;overflow:visible}
-/* respuesta */
+/* feedback */
 .cenit-estado{border-top:1px solid var(--tinta);padding-top:18px;display:flex;flex-direction:column;align-items:flex-start}
 .cenit-estado-c{display:flex;align-items:center;gap:10px;font:600 13px/1.4 var(--font-sans);color:var(--tinta)}
 .cenit-estado h3{font:300 34px/1.04 var(--font-sans);letter-spacing:-.04em;color:var(--tinta);margin:32px 0 12px!important;text-wrap:balance}.cenit-estado h3 b{font-weight:600}.cenit-estado .cenit-boton{margin-top:24px}

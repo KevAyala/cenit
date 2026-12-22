@@ -4,229 +4,229 @@
     "papel": {
       "papel": {
         "$value": "#f4f4f3",
-        "$description": "Fondo de todo. En Papel lleva grano encima; en Noche va liso."
+        "$description": "The background of everything. Paper grain on top in Papel; flat in Noche."
       },
       "papel-2": {
         "$value": "#eaeae7",
-        "$description": "Superficie secundaria: celdas vacías, zonas inactivas."
+        "$description": "Secondary surface: empty cells, inactive areas."
       },
       "tarjeta": {
         "$value": "#fbfbf9",
-        "$description": "Relleno de etiquetas, cajas y campos sobre papel."
+        "$description": "Fill for labels, boxes and fields on paper."
       },
       "tinta": {
         "$value": "#16181b",
-        "$description": "Texto principal, línea fuerte sobre títulos y bordes de controles."
+        "$description": "Main text, the strong line above titles and control borders."
       },
       "tinta-2": {
         "$value": "#3c4047",
-        "$description": "Párrafos y descripciones sobre papel o tarjeta."
+        "$description": "Paragraphs and descriptions on paper or card."
       },
       "tenue": {
         "$value": "#5d6168",
-        "$description": "Notas, unidades, pies de página."
+        "$description": "Notes, units, footers."
       },
       "linea": {
         "$value": "#b9bdc3",
-        "$description": "Línea fina entre bloques. Solo separa; nunca es el borde de un control."
+        "$description": "Thin line between blocks. It only separates; never the border of a control."
       },
       "azul": {
         "$value": "#0d4a86",
-        "$description": "Color principal de interfaz: enlaces, foco y kicker. Las combinaciones lo cambian por su frio."
+        "$description": "Main interface color: links, focus and kicker. Combinations replace it with their frio."
       },
       "azul-medio": {
         "$value": "#5b8fc4",
-        "$description": "Segundo paso del azul en gráficas. No para texto en Papel."
+        "$description": "Second step of blue in charts. Not for text in Papel."
       },
       "azul-lavado": {
         "$value": "#e3ebf4",
-        "$description": "Fondo de cajas relacionadas con datos o almacenamiento."
+        "$description": "Background for boxes about data or storage."
       },
       "naranja": {
         "$value": "#f06a2a",
-        "$description": "Primer aviso y anillos interiores. Solo relleno, nunca texto en Papel."
+        "$description": "First warning and inner rings. Fill only, never text in Papel."
       },
       "naranja-lavado": {
         "$value": "#fde4d6",
-        "$description": "Fondo de la caja que está activa o en uso."
+        "$description": "Background of the box that is active or in use."
       },
       "rojo": {
         "$value": "#e2401a",
-        "$description": "Estado: atender. No cambia con la combinación."
+        "$description": "Status: act now. Does not change with the combination."
       },
       "rojo-texto": {
         "$value": "#be2d0f",
-        "$description": "El mismo rojo para texto chico y mensajes de error (4.7:1 sobre papel con grano)."
+        "$description": "The same red for small text and error messages (4.7:1 on grained paper)."
       },
       "rojo-hondo": {
         "$value": "#8f1f08",
-        "$description": "Extremo alto de la escala. Relleno."
+        "$description": "High end of the scale. Fill."
       },
       "nucleo": {
         "$value": "#3d0a02",
-        "$description": "Centro de los anillos. No se usa en nada más."
+        "$description": "Center of the rings. Not used anywhere else."
       },
       "gris": {
         "$value": "#a9b1ba",
-        "$description": "Comparación o estado anterior en gráficas. Solo relleno."
+        "$description": "Comparison or previous state in charts. Fill only."
       },
       "gris-oscuro": {
         "$value": "#6b7280",
-        "$description": "Sin color asignado: el sistema duda y pasa a una persona."
+        "$description": "No color assigned: the system is unsure and hands over to a person."
       },
       "verde": {
         "$value": "#12945f",
-        "$description": "Punto de estado: en orden. Siempre con texto."
+        "$description": "Status dot: all good. Always with text."
       },
       "ambar": {
         "$value": "#c97d05",
-        "$description": "Punto de estado: revisar. Siempre con texto."
+        "$description": "Status dot: review. Always with text."
       },
       "kicker": {
         "$value": "#0d4a86",
-        "$description": "Línea corta arriba del título. Azul en Papel, durazno en Noche."
+        "$description": "Short line above the title. Blue in Papel, peach in Noche."
       },
       "anillo-base": {
         "$value": "#f4f4f3",
-        "$description": "Disco claro bajo los anillos cálidos. Igual en los dos temas."
+        "$description": "Light disc under the warm rings. Same in both themes."
       },
       "sobre-color": {
         "$value": "#fbfbf9",
-        "$description": "Texto sobre tinta, azul o rojo."
+        "$description": "Text on ink, blue or red."
       },
       "frio": {
         "$value": "{color.papel.azul}",
-        "$description": "Papel gráfico. Color principal: texto, series y botón de color. Cambia con data-combo."
+        "$description": "Graphic paper. Main color: text, series and color button. Changes with data-combo."
       },
       "medio": {
         "$value": "{color.papel.azul-medio}",
-        "$description": "Papel gráfico. Relleno de apoyo. Cambia con data-combo."
+        "$description": "Graphic paper. Supporting fill. Changes with data-combo."
       },
       "calido": {
         "$value": "{color.papel.naranja}",
-        "$description": "Papel gráfico. Relleno claro de contraste. Cambia con data-combo."
+        "$description": "Graphic paper. Light contrast fill. Changes with data-combo."
       },
       "intenso": {
         "$value": "{color.papel.rojo}",
-        "$description": "Papel gráfico. Acento. Cifras de 24px o más y rellenos. Cambia con data-combo."
+        "$description": "Graphic paper. Accent. Figures of 24px or larger, and fills. Changes with data-combo."
       },
       "hondo": {
         "$value": "{color.papel.rojo-hondo}",
-        "$description": "Papel gráfico. Extremo oscuro del acento. Cambia con data-combo."
+        "$description": "Graphic paper. Dark end of the accent. Changes with data-combo."
       }
     },
     "noche": {
       "papel": {
         "$value": "#0b1a2c",
-        "$description": "Fondo de todo. En Papel lleva grano encima; en Noche va liso."
+        "$description": "The background of everything. Paper grain on top in Papel; flat in Noche."
       },
       "papel-2": {
         "$value": "#13263c",
-        "$description": "Superficie secundaria: celdas vacías, zonas inactivas."
+        "$description": "Secondary surface: empty cells, inactive areas."
       },
       "tarjeta": {
         "$value": "#13263c",
-        "$description": "Relleno de etiquetas, cajas y campos sobre papel."
+        "$description": "Fill for labels, boxes and fields on paper."
       },
       "tinta": {
         "$value": "#eef1f4",
-        "$description": "Texto principal, línea fuerte sobre títulos y bordes de controles."
+        "$description": "Main text, the strong line above titles and control borders."
       },
       "tinta-2": {
         "$value": "#c5cfda",
-        "$description": "Párrafos y descripciones sobre papel o tarjeta."
+        "$description": "Paragraphs and descriptions on paper or card."
       },
       "tenue": {
         "$value": "#9fb0c2",
-        "$description": "Notas, unidades, pies de página."
+        "$description": "Notes, units, footers."
       },
       "linea": {
         "$value": "#3a4a5e",
-        "$description": "Línea fina entre bloques. Solo separa; nunca es el borde de un control."
+        "$description": "Thin line between blocks. It only separates; never the border of a control."
       },
       "azul": {
         "$value": "#8fb8e0",
-        "$description": "Color principal de interfaz: enlaces, foco y kicker. Las combinaciones lo cambian por su frio."
+        "$description": "Main interface color: links, focus and kicker. Combinations replace it with their frio."
       },
       "azul-medio": {
         "$value": "#5b8fc4",
-        "$description": "Segundo paso del azul en gráficas. No para texto en Papel."
+        "$description": "Second step of blue in charts. Not for text in Papel."
       },
       "azul-lavado": {
         "$value": "#1b3654",
-        "$description": "Fondo de cajas relacionadas con datos o almacenamiento."
+        "$description": "Background for boxes about data or storage."
       },
       "naranja": {
         "$value": "#f06a2a",
-        "$description": "Primer aviso y anillos interiores. Solo relleno, nunca texto en Papel."
+        "$description": "First warning and inner rings. Fill only, never text in Papel."
       },
       "naranja-lavado": {
         "$value": "#4a2a1c",
-        "$description": "Fondo de la caja que está activa o en uso."
+        "$description": "Background of the box that is active or in use."
       },
       "rojo": {
         "$value": "#ff7a55",
-        "$description": "Estado: atender. No cambia con la combinación."
+        "$description": "Status: act now. Does not change with the combination."
       },
       "rojo-texto": {
         "$value": "#ff7a55",
-        "$description": "El mismo rojo para texto chico y mensajes de error (4.7:1 sobre papel con grano)."
+        "$description": "The same red for small text and error messages (4.7:1 on grained paper)."
       },
       "rojo-hondo": {
         "$value": "#dd5430",
-        "$description": "Extremo alto de la escala. Relleno."
+        "$description": "High end of the scale. Fill."
       },
       "nucleo": {
         "$value": "#3d0a02",
-        "$description": "Centro de los anillos. No se usa en nada más."
+        "$description": "Center of the rings. Not used anywhere else."
       },
       "gris": {
         "$value": "#6b7f96",
-        "$description": "Comparación o estado anterior en gráficas. Solo relleno."
+        "$description": "Comparison or previous state in charts. Fill only."
       },
       "gris-oscuro": {
         "$value": "#9fb0c2",
-        "$description": "Sin color asignado: el sistema duda y pasa a una persona."
+        "$description": "No color assigned: the system is unsure and hands over to a person."
       },
       "verde": {
         "$value": "#4cc38a",
-        "$description": "Punto de estado: en orden. Siempre con texto."
+        "$description": "Status dot: all good. Always with text."
       },
       "ambar": {
         "$value": "#e5a13a",
-        "$description": "Punto de estado: revisar. Siempre con texto."
+        "$description": "Status dot: review. Always with text."
       },
       "kicker": {
         "$value": "#f6a374",
-        "$description": "Línea corta arriba del título. Azul en Papel, durazno en Noche."
+        "$description": "Short line above the title. Blue in Papel, peach in Noche."
       },
       "anillo-base": {
         "$value": "#f4f4f3",
-        "$description": "Disco claro bajo los anillos cálidos. Igual en los dos temas."
+        "$description": "Light disc under the warm rings. Same in both themes."
       },
       "sobre-color": {
         "$value": "#0b1a2c",
-        "$description": "Texto sobre tinta, azul o rojo."
+        "$description": "Text on ink, blue or red."
       },
       "frio": {
         "$value": "{color.noche.azul}",
-        "$description": "Papel gráfico. Color principal: texto, series y botón de color. Cambia con data-combo."
+        "$description": "Graphic paper. Main color: text, series and color button. Changes with data-combo."
       },
       "medio": {
         "$value": "{color.noche.azul-medio}",
-        "$description": "Papel gráfico. Relleno de apoyo. Cambia con data-combo."
+        "$description": "Graphic paper. Supporting fill. Changes with data-combo."
       },
       "calido": {
         "$value": "{color.noche.naranja}",
-        "$description": "Papel gráfico. Relleno claro de contraste. Cambia con data-combo."
+        "$description": "Graphic paper. Light contrast fill. Changes with data-combo."
       },
       "intenso": {
         "$value": "{color.noche.rojo}",
-        "$description": "Papel gráfico. Acento. Cifras de 24px o más y rellenos. Cambia con data-combo."
+        "$description": "Graphic paper. Accent. Figures of 24px or larger, and fills. Changes with data-combo."
       },
       "hondo": {
         "$value": "{color.noche.rojo-hondo}",
-        "$description": "Papel gráfico. Extremo oscuro del acento. Cambia con data-combo."
+        "$description": "Graphic paper. Dark end of the accent. Changes with data-combo."
       }
     },
     "combinacion": {
@@ -359,63 +359,63 @@
         "value": 4.0,
         "unit": "px"
       },
-      "$description": "Entre un número y su unidad."
+      "$description": "Between a number and its unit."
     },
     "esp-8": {
       "$value": {
         "value": 8.0,
         "unit": "px"
       },
-      "$description": "Entre punto y texto."
+      "$description": "Between a dot and its text."
     },
     "esp-12": {
       "$value": {
         "value": 12.0,
         "unit": "px"
       },
-      "$description": "Entre barras de un mismo grupo."
+      "$description": "Between bars in the same group."
     },
     "esp-16": {
       "$value": {
         "value": 16.0,
         "unit": "px"
       },
-      "$description": "De la línea fina al contenido."
+      "$description": "From the thin line to the content."
     },
     "esp-24": {
       "$value": {
         "value": 24.0,
         "unit": "px"
       },
-      "$description": "Entre bloques de una columna."
+      "$description": "Between blocks in a column."
     },
     "esp-32": {
       "$value": {
         "value": 32.0,
         "unit": "px"
       },
-      "$description": "Relleno de tarjeta grande."
+      "$description": "Padding for large cards."
     },
     "esp-48": {
       "$value": {
         "value": 48.0,
         "unit": "px"
       },
-      "$description": "Entre columnas."
+      "$description": "Between columns."
     },
     "esp-64": {
       "$value": {
         "value": 64.0,
         "unit": "px"
       },
-      "$description": "Entre secciones, y margen de página en escritorio."
+      "$description": "Between sections, and desktop page margin."
     },
     "esp-96": {
       "$value": {
         "value": 96.0,
         "unit": "px"
       },
-      "$description": "Aire alrededor de los anillos."
+      "$description": "Space around the rings."
     }
   },
   "radius": {
@@ -425,21 +425,21 @@
         "value": 4.0,
         "unit": "px"
       },
-      "$description": "Celdas de una matriz."
+      "$description": "Cells in a matrix."
     },
     "radio-caja": {
       "$value": {
         "value": 10.0,
         "unit": "px"
       },
-      "$description": "Cajas y campos."
+      "$description": "Boxes and fields."
     },
     "radio-pildora": {
       "$value": {
         "value": 40.0,
         "unit": "px"
       },
-      "$description": "Botones y etiquetas."
+      "$description": "Buttons and labels."
     }
   },
   "font": {
